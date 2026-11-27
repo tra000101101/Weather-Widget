@@ -1,0 +1,4 @@
+<resources>
+  <string name="app_name">Weather Widget</string>
+  <string name="widget_description">Today\'s min/max, rain chance and an hourly forecast</string>
+</resources>

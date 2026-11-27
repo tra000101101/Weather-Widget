@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+  android:id="@+id/root"
+  android:layout_width="match_parent"
+  android:layout_height="match_parent"
+  android:background="@drawable/widget_bg"
+  android:orientation="vertical"
+  android:paddingStart="6dp"
+  android:paddingEnd="6dp"
+  android:paddingTop="6dp"
+  android:paddingBottom="4dp">
+
+  <!-- Header: day, min, max, rain chance / amount, refresh -->
+  <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="4dp">
+
+    <TextView android:id="@+id/day_label"
+      android:layout_width="wrap_content" android:layout_height="wrap_content"
+      android:textColor="#FFFFFF" android:textSize="13sp" android:textStyle="bold"
+      android:text="TODAY" android:maxLines="1" />
+
+    <TextView android:id="@+id/day_min"
+      android:layout_width="wrap_content" android:layout_height="wrap_content"
+      android:layout_marginStart="8dp"
+      android:textColor="#FFE58A" android:textSize="13sp" android:textStyle="bold"
+      android:text="--°" android:maxLines="1" />
+
+    <TextView android:id="@+id/day_max"
+      android:layout_width="wrap_content" android:layout_height="wrap_content"
+      android:layout_marginStart="5dp"
+      android:textColor="#FF8A4C" android:textSize="13sp" android:textStyle="bold"
+      android:text="--°" android:maxLines="1" />
+
+    <TextView android:id="@+id/day_rain"
+      android:layout_width="0dp" android:layout_height="wrap_content"
+      android:layout_weight="1"
+      android:layout_marginStart="8dp"
+      android:textColor="#7CC8F2" android:textSize="12sp"
+      android:ellipsize="end" android:maxLines="1" />
+
+    <TextView android:id="@+id/refresh"
+      android:layout_width="28dp" android:layout_height="24dp"
+      android:gravity="center"
+      android:textColor="#B8C7D9" android:textSize="15sp"
+      android:text="⟳" />
+  </LinearLayout>
+
+  <!-- Hourly strip with paging arrows -->
+  <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="0dp"
+    android:layout_weight="1"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+    <TextView android:id="@+id/prev"
+      android:layout_width="20dp" android:layout_height="match_parent"
+      android:gravity="center"
+      android:textColor="#B8C7D9" android:textSize="16sp"
+      android:text="‹" />
+
+    <LinearLayout android:id="@+id/hours"
+      android:layout_width="0dp" android:layout_height="match_parent"
+      android:layout_weight="1"
+      android:gravity="center_vertical"
+      android:orientation="horizontal" />
+
+    <TextView android:id="@+id/next"
+      android:layout_width="20dp" android:layout_height="match_parent"
+      android:gravity="center"
+      android:textColor="#B8C7D9" android:textSize="16sp"
+      android:text="›" />
+  </LinearLayout>
+
+  <TextView android:id="@+id/status"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:gravity="center"
+    android:textColor="#B8C7D9" android:textSize="11sp"
+    android:visibility="gone" />
+</LinearLayout>
